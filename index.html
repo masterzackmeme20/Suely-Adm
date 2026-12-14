@@ -128,7 +128,7 @@ input[type=radio]{width:18px;height:18px;margin-right:8px;padding:0;accent-color
 // Link do Apps Script (termina em /exec)
 var API='https://script.google.com/macros/s/AKfycbwfnQHgLxHhLdncNQorsUWzYJHMlhaps3phkpgetKDJtGrij-56BNxRB-sBLAobfGdn/exec';
 var NOVO=false,senha='',D={produtos:[],config:{}},cats=[],ed=null,pend=null,tams=[];
-var ICONS={camiseta:'Blusa ou camiseta',vestido:'Vestido',calca:'Calça',saia:'Saia',sutia:'Sutiã',tenis:'Tênis',salto:'Salto',sandalia:'Sandália',presente:'Caixa de presente'};
+var ICONS={camiseta:'Blusa ou camiseta',vestido:'Vestido',calca:'Calça',saia:'Saia',sutia:'Sutiã',tenis:'Tênis',salto:'Salto',sandalia:'Sandália',presente:'Caixa de presente',camisola:'Camisolas',lingerie:'Lingerie',cuecas:'Cuecas',pijama:'Pijamas',artesanato:'Artesanatos',bijouteria:'Bijouterias',cosmetico:'Cosméticos',modafem:'Moda feminina',modamasc:'Moda masculina'};
 var DEF=[{id:'roupas',nome:'Roupas',icone:'camiseta'},{id:'calcados',nome:'Calçados',icone:'tenis'},{id:'acessorios',nome:'Acessórios',icone:'presente'},{id:'casa',nome:'Casa e utilidades',icone:'presente'},{id:'presentes',nome:'Presentes',icone:'presente'}];
 var $=function(i){return document.getElementById(i)};
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
